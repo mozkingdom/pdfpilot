@@ -1,0 +1,7 @@
+*.keystore
+*.jks
+keystore*
+pass.txt
+*password*
+build/
+out/
